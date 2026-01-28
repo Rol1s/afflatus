@@ -1,0 +1,539 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Прайс-лист AFFLATUS - Фулфилмент для маркетплейсов</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        @page {
+            size: A4;
+            margin: 0;
+        }
+
+        body {
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+            color: #1a1a1a;
+            background: #fff;
+            line-height: 1.6;
+        }
+
+        .container {
+            max-width: 210mm;
+            margin: 0 auto;
+            padding: 20mm;
+            background: #fff;
+        }
+
+        .header {
+            text-align: center;
+            margin-bottom: 30px;
+            padding-bottom: 20px;
+            border-bottom: 3px solid #0b73b6;
+        }
+
+        .logo {
+            height: 60px;
+            margin-bottom: 15px;
+        }
+
+        .header h1 {
+            font-size: 32px;
+            color: #0b73b6;
+            margin-bottom: 10px;
+            font-weight: 700;
+        }
+
+        .header .subtitle {
+            font-size: 18px;
+            color: #666;
+            font-weight: 400;
+        }
+
+        .date {
+            text-align: right;
+            color: #666;
+            font-size: 14px;
+            margin-bottom: 30px;
+        }
+
+        .section {
+            margin-bottom: 40px;
+            page-break-inside: avoid;
+        }
+
+        .section-title {
+            font-size: 24px;
+            color: #0b73b6;
+            margin-bottom: 20px;
+            padding-bottom: 10px;
+            border-bottom: 2px solid #e5e5e5;
+            font-weight: 700;
+        }
+
+        .table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-bottom: 30px;
+            font-size: 14px;
+        }
+
+        .table th {
+            background: #0b73b6;
+            color: #fff;
+            padding: 12px;
+            text-align: left;
+            font-weight: 600;
+        }
+
+        .table td {
+            padding: 10px 12px;
+            border-bottom: 1px solid #e5e5e5;
+        }
+
+        .table tr:nth-child(even) {
+            background: #f8f9fa;
+        }
+
+        .table tr:hover {
+            background: #e8f4f8;
+        }
+
+        .price {
+            font-weight: 700;
+            color: #0b73b6;
+            text-align: right;
+            white-space: nowrap;
+        }
+
+        .note {
+            font-size: 12px;
+            color: #666;
+            font-style: italic;
+            margin-top: 10px;
+        }
+
+        .highlight-box {
+            background: #e8f4f8;
+            border-left: 4px solid #0b73b6;
+            padding: 15px;
+            margin: 20px 0;
+        }
+
+        .highlight-box strong {
+            color: #0b73b6;
+        }
+
+        .footer {
+            margin-top: 50px;
+            padding-top: 20px;
+            border-top: 2px solid #e5e5e5;
+            text-align: center;
+            font-size: 12px;
+            color: #666;
+        }
+
+        .contact-info {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 20px;
+            margin-top: 30px;
+        }
+
+        .contact-item {
+            padding: 15px;
+            background: #f8f9fa;
+            border-radius: 8px;
+        }
+
+        .contact-item strong {
+            color: #0b73b6;
+            display: block;
+            margin-bottom: 5px;
+        }
+
+        @media print {
+            body {
+                background: #fff;
+            }
+            .container {
+                padding: 15mm;
+            }
+            .section {
+                page-break-inside: avoid;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>ПРАЙС-ЛИСТ</h1>
+            <div class="subtitle">Фулфилмент для маркетплейсов</div>
+        </div>
+
+        <div class="date">Дата: 26.01.2026</div>
+
+        <!-- Тарифы на забор карго -->
+        <div class="section">
+            <h2 class="section-title">Тарифы на забор карго</h2>
+            <div class="highlight-box">
+                <strong>Подача автомобиля день в день</strong> после оформления заявки. Сообщаем стоимость заблаговременно.
+            </div>
+            <table class="table">
+                <thead>
+                    <tr>
+                        <th>Услуга</th>
+                        <th>Описание</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td><strong>Забор от поставщиков</strong></td>
+                        <td>Доставка из любой точки России и мира — автомобилем, ж/д, морем, авиа</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Международная логистика</strong></td>
+                        <td>Организуем доставку из Китая, Турции, Индии и Европы. Выгоднее конкурентов!</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Доставка образцов</strong></td>
+                        <td>Ознакомьтесь с товаром перед крупной закупкой</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Отсрочка платежа</strong></td>
+                        <td>Гибкие условия оплаты для вашего удобства</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Оплата по прибытию</strong></td>
+                        <td>Платите только после доставки в Россию</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Выкуп без комиссии</strong></td>
+                        <td>Экономьте на посреднических услугах</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+
+        <!-- Тарифы на доставку ТК -->
+        <div class="section">
+            <h2 class="section-title">Тарифы на доставку транспортной компанией</h2>
+            
+            <h3 style="margin: 20px 0 15px 0; color: #2e2d79; font-size: 18px;">На следующий день</h3>
+            <table class="table">
+                <thead>
+                    <tr>
+                        <th>Вес</th>
+                        <th class="price">Стоимость</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>До 3 кг</td>
+                        <td class="price">650 ₽</td>
+                    </tr>
+                    <tr>
+                        <td>До 5 кг</td>
+                        <td class="price">800 ₽</td>
+                    </tr>
+                    <tr>
+                        <td>До 10 кг</td>
+                        <td class="price">950 ₽</td>
+                    </tr>
+                    <tr>
+                        <td>До 20 кг</td>
+                        <td class="price">1 200 ₽</td>
+                    </tr>
+                    <tr>
+                        <td>До 25 кг</td>
+                        <td class="price">1 350 ₽</td>
+                    </tr>
+                </tbody>
+            </table>
+
+            <h3 style="margin: 20px 0 15px 0; color: #2e2d79; font-size: 18px;">День в день</h3>
+            <table class="table">
+                <thead>
+                    <tr>
+                        <th>Вес</th>
+                        <th class="price">Стоимость</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>До 5 кг</td>
+                        <td class="price">1 500 ₽</td>
+                    </tr>
+                    <tr>
+                        <td>До 20 кг</td>
+                        <td class="price">2 000 ₽</td>
+                    </tr>
+                </tbody>
+            </table>
+
+            <div class="note">
+                <strong>Примечание:</strong> Более 25 кг: +100 ₽/10кг (след. день), +200 ₽/10кг (день в день)
+            </div>
+        </div>
+
+        <!-- Доставка на маркетплейсы -->
+        <div class="section">
+            <h2 class="section-title">Доставка на маркетплейсы</h2>
+            <table class="table">
+                <thead>
+                    <tr>
+                        <th>Условие</th>
+                        <th>Тариф</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Ожидание 1 час</td>
+                        <td class="price">Бесплатно</td>
+                    </tr>
+                    <tr>
+                        <td>До 5 тонн (далее)</td>
+                        <td class="price">30 мин / 500 ₽</td>
+                    </tr>
+                    <tr>
+                        <td>До 5-20 тонн (далее)</td>
+                        <td class="price">30 мин / 650 ₽</td>
+                    </tr>
+                </tbody>
+            </table>
+            <div class="note">
+                <strong>Примечания:</strong><br>
+                • Расчет отправки более 7 палет уточняйте в отделе логистики<br>
+                • Стоимость отправления на другие адреса МП уточняйте в отделе логистики<br>
+                • Также производим отправки по кросс-докингу на региональные склады, стоимость уточняйте в отделе логистики
+            </div>
+        </div>
+
+        <!-- Складские услуги и обработка -->
+        <div class="section">
+            <h2 class="section-title">Складские услуги и обработка</h2>
+            <p style="margin-bottom: 20px; color: #666;">Полный перечень операций для работы с маркетплейсами</p>
+
+            <h3 style="margin: 20px 0 15px 0; color: #2e2d79; font-size: 18px;">Хранение</h3>
+            <table class="table">
+                <thead>
+                    <tr>
+                        <th>Условие</th>
+                        <th class="price">Стоимость</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>До 1 м³</td>
+                        <td class="price">1 550 ₽/мес</td>
+                    </tr>
+                    <tr>
+                        <td>Более 4 м³</td>
+                        <td class="price">+1 550 ₽/м³</td>
+                    </tr>
+                    <tr>
+                        <td>Безопасное хранение</td>
+                        <td class="price">Включено</td>
+                    </tr>
+                </tbody>
+            </table>
+
+            <h3 style="margin: 20px 0 15px 0; color: #2e2d79; font-size: 18px;">Приемка</h3>
+            <table class="table">
+                <thead>
+                    <tr>
+                        <th>Услуга</th>
+                        <th class="price">Стоимость</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>ПРР короба</td>
+                        <td class="price">от 11 ₽</td>
+                    </tr>
+                    <tr>
+                        <td>ПРР паллеты</td>
+                        <td class="price">110 ₽</td>
+                    </tr>
+                    <tr>
+                        <td>Пересчет</td>
+                        <td class="price">5,5 ₽/шт</td>
+                    </tr>
+                </tbody>
+            </table>
+
+            <h3 style="margin: 20px 0 15px 0; color: #2e2d79; font-size: 18px;">Маркировка</h3>
+            <table class="table">
+                <thead>
+                    <tr>
+                        <th>Услуга</th>
+                        <th class="price">Стоимость</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Штрихкодирование</td>
+                        <td class="price">6 ₽</td>
+                    </tr>
+                    <tr>
+                        <td>Бирки</td>
+                        <td class="price">10 ₽/шт</td>
+                    </tr>
+                </tbody>
+            </table>
+
+            <h3 style="margin: 20px 0 15px 0; color: #2e2d79; font-size: 18px;">Комплектация</h3>
+            <table class="table">
+                <thead>
+                    <tr>
+                        <th>Услуга</th>
+                        <th class="price">Стоимость</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Упаковка короба</td>
+                        <td class="price">6 ₽</td>
+                    </tr>
+                    <tr>
+                        <td>Вкладывание</td>
+                        <td class="price">4 ₽</td>
+                    </tr>
+                    <tr>
+                        <td>Комплектация</td>
+                        <td class="price">12 ₽/ед</td>
+                    </tr>
+                </tbody>
+            </table>
+
+            <h3 style="margin: 20px 0 15px 0; color: #2e2d79; font-size: 18px;">Упаковка</h3>
+            <table class="table">
+                <thead>
+                    <tr>
+                        <th>Услуга</th>
+                        <th class="price">Стоимость</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Короба FBS</td>
+                        <td class="price">от 40 ₽</td>
+                    </tr>
+                    <tr>
+                        <td>Пленка термоусадочная</td>
+                        <td class="price">от 13 ₽</td>
+                    </tr>
+                    <tr>
+                        <td>Пакеты фирменные</td>
+                        <td class="price">от 18 ₽</td>
+                    </tr>
+                </tbody>
+            </table>
+
+            <h3 style="margin: 20px 0 15px 0; color: #2e2d79; font-size: 18px;">Дополнительно</h3>
+            <table class="table">
+                <thead>
+                    <tr>
+                        <th>Услуга</th>
+                        <th class="price">Стоимость</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Отбраковка</td>
+                        <td class="price">от 25 ₽</td>
+                    </tr>
+                    <tr>
+                        <td>Инструкция А4</td>
+                        <td class="price">4 ₽</td>
+                    </tr>
+                    <tr>
+                        <td>Документация</td>
+                        <td class="price">Бесплатно</td>
+                    </tr>
+                </tbody>
+            </table>
+
+            <div class="highlight-box" style="margin-top: 20px;">
+                <strong>Важно:</strong> Цены указаны без НДС, НДС + 22%
+            </div>
+        </div>
+
+        <!-- Работа с маркетплейсами -->
+        <div class="section">
+            <h2 class="section-title">Работаем со всеми маркетплейсами</h2>
+            <table class="table">
+                <thead>
+                    <tr>
+                        <th>Платформа</th>
+                        <th>Услуги</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td><strong>OZON</strong></td>
+                        <td>FBS, FBO — все схемы поставок</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Wildberries</strong></td>
+                        <td>Быстрая отгрузка на склады WB</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Яндекс.Маркет</strong></td>
+                        <td>Работа по всем моделям</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Сбермегамаркет</strong></td>
+                        <td>Интеграция и доставка</td>
+                    </tr>
+                    <tr>
+                        <td><strong>AliExpress</strong></td>
+                        <td>Работа с экспортом</td>
+                    </tr>
+                    <tr>
+                        <td><strong>И другие</strong></td>
+                        <td>Lamoda, ВсеИнструменты, ваш магазин</td>
+                    </tr>
+                </tbody>
+            </table>
+            <div class="note">
+                Опытный менеджер консультирует по регламентам работы с каждым маркетплейсом. Обеспечиваем беспроблемные поставки!
+            </div>
+        </div>
+
+        <!-- Контакты -->
+        <div class="section">
+            <h2 class="section-title">Контакты</h2>
+            <div class="contact-info">
+                <div class="contact-item">
+                    <strong>Руководитель отдела продаж</strong>
+                    Максим
+                </div>
+                <div class="contact-item">
+                    <strong>Телефон</strong>
+                    <a href="tel:+79158886328" style="color: #0b73b6; text-decoration: none;">+7 (915) 888-63-28</a>
+                </div>
+                <div class="contact-item">
+                    <strong>Адрес склада</strong>
+                    г. Старая Купавна, ул. Дорожная, д. 16а
+                </div>
+                <div class="contact-item">
+                    <strong>Режим работы</strong>
+                    Пн-Пт, 9:00 — 18:00
+                </div>
+            </div>
+        </div>
+
+        <div class="footer">
+            <p><strong>AFFLATUS</strong> — Ваш надежный партнер в логистике</p>
+            <p>С Afflatus ваш товар пройдет полный цикл от поставщика до конечного потребителя без вашего личного участия!</p>
+        </div>
+    </div>
+</body>
+</html>
